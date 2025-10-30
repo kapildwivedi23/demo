@@ -1,0 +1,480 @@
+id,feedback,sentiment,source,datetime,cleaned_feedback
+77,The update fixed all my issues. Thanks! pls,positive,Website,2025-05-19T22:25:28,update fixed issue thanks pls
+159,Completely waste of money.!!!,negative,Twitter,2025-02-06T14:27:24,completely waste money
+718,"Terrible service, not recommended. www.example.org",negative,Instagram,2025-05-20T12:11:44,terrible service recommended
+603,"Terrible  service,  not  recommended.",negative,Email,2025-01-07T07:35:59,terrible service recommended
+248,Customer support was unhelpful. https://shop.example.com,negative,Website,2025-04-09T06:23:22,customer support unhelpful
+717,@support Highly satisfied with my experience.,positive,Instagram,2025-07-15T11:29:37,highly satisfied experience
+110,Customer  support  was  unhelpful.,negative,Twitter,2025-10-10T19:47:08,customer support unhelpful
+271,NEVER BUYING FROM HERE AGAIN.,negative,Instagram,2025-10-13T19:17:47,never buying
+334,The interface is confusing and slow.!!!,negative,Email,2025-07-26T18:46:22,interface confusing slow
+567,Never buying from here again. pls,negative,Email,2025-07-15T22:20:34,never buying pls
+345,The  product  quality  is  amazing!,positive,Chat,2025-07-30T22:25:50,product quality amazing
+383,My issue was ignored by the support team.!!!,negative,Chat,2025-01-14T11:36:35,issue ignored support team
+45,WAITING TO TEST THE PRODUCT PROPERLY.,neutral,Twitter,2025-07-30T09:02:07,waiting test product properly
+528,@support Waiting to test the product properly.,neutral,Website,2025-04-04T22:41:25,waiting test product properly
+329,@helpdesk Excellent customer support team.,positive,Twitter,2025-08-08T06:02:35,excellent customer support team
+245,Great service and friendly staff!,positive,Instagram,2025-04-06T10:32:21,great service friendly staff
+175,Support  staff  were  polite  and  efficient.,positive,Chat,2025-09-27T03:24:09,support staff polite efficient
+377,I love how quick the response was.!!!,positive,Email,2025-01-12T02:20:50,love quick response
+975,Never  buying  from  here  again.,negative,Website,2025-02-21T12:21:54,never buying
+71,Great servce and friendly staff!,positive,Chat,2025-01-11T22:37:19,great servce friendly staff
+877,I love how quick the response was. #issue,positive,Twitter,2025-01-14T10:21:01,love quick response
+949,Customer support was unhelpful. #issue,negative,Website,2025-04-15T05:11:00,customer support unhelpful
+733,Delivery was delayed by 5 days. OrderID: 2749,negative,Twitter,2025-09-07T03:05:23,delivery delayed day orderid
+50,"Terrible service, not recommended.",negative,Chat,2025-03-27T14:47:49,terrible service recommended
+651,I'M DISAPPOINTED WITH THE QUALITY.,negative,Twitter,2025-03-25T04:29:53,im disappointed quality
+586,I love how quick the response was. :),positive,Email,2025-05-17T14:17:15,love quick response
+769,The product stopped working after a week.!!!,negative,Website,2025-05-30T16:27:21,product stopped working week
+351,THE PRODUCT QUALITY IS AMAZING!,positive,Email,2025-01-31T06:02:27,product quality amazing
+918,Completely waste of money.,negative,Website,2025-06-05T11:25:16,completely waste money
+1059,Completely  waste  of  money.,negative,Instagram,2025-03-29T06:25:21,completely waste money
+209,@user123 Support staff were polite and efficient.,positive,Instagram,2025-09-03T19:08:23,support staff polite efficient
+124,Delivery was delayed by 5 days. pls,negative,Twitter,2025-04-23T23:10:42,delivery delayed day pls
+589,Excellent customer support team.!!!,positive,Twitter,2025-06-15T05:46:29,excellent customer support team
+619,Support staff were polite and efficient. OrderID: 3509,positive,Instagram,2025-08-17T21:40:05,support staff polite efficient orderid
+1038,The product stopped working after a week. #feedback,negative,Chat,2025-02-10T02:10:54,product stopped working week
+721,The update fixed all my issues. Thanks! http://example.com,positive,Website,2025-04-12T15:28:43,update fixed issue thanks
+802,Packaging was fine.!!!,neutral,Chat,2025-01-09T17:27:31,packaging fine
+1006,@support Packaging was fine.,neutral,Email,2025-07-11T05:03:32,packaging fine
+571,@user123 Great service and friendly staff!,positive,Email,2025-04-18T06:04:37,great service friendly staff
+546,COMPLETELY WASTE OF MONEY.,negative,Twitter,2025-04-26T22:04:37,completely waste money
+79,I received the order yesterday. #issue,neutral,Instagram,2025-10-19T22:13:17,received order yesterday
+974,Very  user-friendly  interface.,positive,Instagram,2025-04-30T21:49:47,userfriendly interface
+414,It works as described.!!!,neutral,Email,2025-08-01T05:26:53,work described
+102,The interface is confusing and slow. :),negative,Instagram,2025-02-15T11:27:04,interface confusing slow
+356,Customer support was unhelpful. www.example.org,negative,Email,2025-03-25T18:04:25,customer support unhelpful
+439,@helpdesk Got what I expected.,neutral,Email,2025-09-07T12:06:38,got expected
+922,Support staff were polite and efficient. #issue,positive,Chat,2025-01-12T01:00:55,support staff polite efficient
+1028,The  product  stopped  working  after  a  week.,negative,Email,2025-01-03T01:46:18,product stopped working week
+148,Customer support was unhelpful.!!!,negative,Website,2025-10-15T12:00:07,customer support unhelpful
+1121,I'm disappointed with the quality.,negative,Website,2025-01-22T22:06:49,im disappointed quality
+463,I'm disappointed with the quality.!!!,negative,Instagram,2025-03-18T20:19:43,im disappointed quality
+615,Highly satisfied with my experience. https://shop.example.com,positive,Chat,2025-02-09T11:49:18,highly satisfied experience
+44,Too many bugs in the app. :),negative,Instagram,2025-03-21T08:37:09,many bug app
+59,"Nothing special, nothing terrible.!!!",neutral,Email,2025-08-22T04:51:17,nothing special nothing terrible
+616,This is my favorite brand ever! :),positive,Twitter,2025-01-20T20:58:54,favorite brand ever
+291,The interface is confusing and slow.,negative,Website,2025-05-04T20:37:57,interface confusing slow
+1139,Packaging  was  fine.,neutral,Chat,2025-04-24T12:14:23,packaging fine
+823,VERY USER-FRIENDLY INTERFACE.,positive,Instagram,2025-06-11T13:42:07,userfriendly interface
+591,Average performance so far.,neutral,Instagram,2025-06-16T00:32:54,average performance far
+997,Support staff were polite and efficient. http://example.com,positive,Website,2025-06-30T08:22:49,support staff polite efficient
+1016,I'm disappointed with the quality. http://example.com,negative,Instagram,2025-05-07T19:08:45,im disappointed quality
+594,The product quality is amazing! pls,positive,Chat,2025-09-07T08:28:17,product quality amazing pls
+742,Waiting to test the product properly. OrderID: 3703,neutral,Website,2025-01-21T04:51:21,waiting test product properly orderid
+1196,Customer support was unhelpful.,negative,Website,2025-09-25T12:25:49,customer support unhelpful
+52,Price seems reasonable.!!!,neutral,Twitter,2025-07-26T10:45:52,price seems reasonable
+550,Got what I expected. http://example.com,neutral,Chat,2025-04-28T11:29:43,got expected
+1154,Excellent customer support team.,positive,Email,2025-01-01T23:36:59,excellent customer support team
+244,I received the order yesterday. OrderID: 4804,neutral,Email,2025-03-31T15:12:53,received order yesterday orderid
+702,@support I received the order yesterday.,neutral,Website,2025-08-06T22:41:30,received order yesterday
+1073,Support staff were polite and efficient. — thanks!,positive,Instagram,2025-03-01T17:33:18,support staff polite efficient thanks
+297,Delivery was delayed by 5 days. http://example.com,negative,Instagram,2025-10-13T20:11:50,delivery delayed day
+55,The update fixed all my issues. Thanks! :),positive,Chat,2025-02-13T10:19:56,update fixed issue thanks
+744,MY ISSUE WAS IGNORED BY THE SUPPORT TEAM.,negative,Instagram,2025-03-06T07:30:21,issue ignored support team
+584,I love how quick the response was. #help,positive,Email,2025-04-30T03:17:02,love quick response
+57,It works as described. :),neutral,Instagram,2025-10-22T07:04:45,work described
+482,Great service and friendly staff! OrderID: 4275,positive,Chat,2025-05-27T09:07:21,great service friendly staff orderid
+267,It works as described. #feedback,neutral,Twitter,2025-05-02T10:59:12,work described
+1197,Highly  satisfied  with  my  experience.,positive,Instagram,2025-01-21T14:06:47,highly satisfied experience
+1172,I received the order yesterday. :),neutral,Chat,2025-03-17T11:39:36,received order yesterday
+221,Customer support was unhelpful. :),negative,Twitter,2025-04-08T05:48:05,customer support unhelpful
+983,Customer support was unhelpful. http://example.com,negative,Email,2025-04-25T08:23:02,customer support unhelpful
+1093,I received the order yesterday. pls,neutral,Instagram,2025-05-21T23:01:21,received order yesterday pls
+629,This is my favorite brand ever! #issue,positive,Email,2025-02-04T14:09:00,favorite brand ever
+995,Never buying from here again.!!!,negative,Website,2025-01-19T07:32:38,never buying
+622,@helpdesk My issue was ignored by the support team.,negative,Website,2025-05-07T08:49:20,issue ignored support team
+837,@user123 Completely waste of money.,negative,Website,2025-04-06T21:00:08,completely waste money
+443,I'm disappointed with the quality. #issue,negative,Email,2025-07-16T18:19:33,im disappointed quality
+328,I'm disappointed with the quality. #help,negative,Twitter,2025-02-14T15:59:09,im disappointed quality
+680,@support Excellent customer support team.,positive,Instagram,2025-03-02T09:55:37,excellent customer support team
+1149,Customer support was unhelpful. #feedback,negative,Chat,2025-07-23T18:01:24,customer support unhelpful
+888,Completely waste of money. http://example.com,negative,Website,2025-08-06T15:02:15,completely waste money
+108,This is my favorite brand ever!!!!,positive,Email,2025-05-22T15:06:27,favorite brand ever
+1120,Completely waste of money. OrderID: 7643,negative,Chat,2025-01-04T15:28:22,completely waste money orderid
+746,The product stopped working after a week. OrderID: 5934,negative,Email,2025-10-13T08:34:45,product stopped working week orderid
+210,My issue was ignored by the support team. https://shop.example.com,negative,Instagram,2025-08-27T18:50:11,issue ignored support team
+618,"The product is okay, not too bad. OrderID: 7266",neutral,Website,2025-01-22T11:37:33,product okay bad orderid
+171,The update fixed all my issues. Thanks!,positive,Website,2025-03-23T13:14:56,update fixed issue thanks
+197,The interface is confusing and slow. pls,negative,Instagram,2025-06-23T06:48:06,interface confusing slow pls
+82,I'm disappointed with the quality. OrderID: 9041,negative,Email,2025-02-17T10:42:46,im disappointed quality orderid
+544,I'm disappointed with the quality. OrderID: 1590,negative,Email,2025-03-22T03:09:42,im disappointed quality orderid
+332,"The product is okay, not too bad.",neutral,Chat,2025-03-09T09:05:25,product okay bad
+867,Fast delivery and good packaging.,positive,Twitter,2025-01-24T00:11:42,fast delivery good packaging
+129,"The product is okay, not too bad. #help",neutral,Twitter,2025-10-27T13:52:21,product okay bad
+410,Great service and friendly staff!!!!,positive,Website,2025-03-17T04:22:45,great service friendly staff
+862,Never buying from here again. :),negative,Chat,2025-04-15T06:56:15,never buying
+452,Waiting  to  test  the  product  properly.,neutral,Chat,2025-03-15T02:29:26,waiting test product properly
+771,The product quality is amazing! #feedback,positive,Chat,2025-04-15T18:57:27,product quality amazing
+630,TOO MANY BUGS IN THE APP.,negative,Instagram,2025-04-29T13:51:39,many bug app
+156,Support staff were polite and efficient. https://shop.example.com,positive,Website,2025-09-07T19:11:06,support staff polite efficient
+576,My  issue  was  ignored  by  the  support  team.,negative,Website,2025-06-08T12:38:24,issue ignored support team
+320,Fast delivery and good packaging. :),positive,Twitter,2025-02-13T04:52:36,fast delivery good packaging
+275,I love how quick the response was. pls,positive,Chat,2025-04-15T14:26:27,love quick response pls
+287,Delivery was delayed by 5 days. OrderID: 2320,negative,Email,2025-02-17T14:45:20,delivery delayed day orderid
+701,@user123 Waiting to test the product properly.,neutral,Chat,2025-09-07T23:57:15,waiting test product properly
+454,Delivery was delayed by 5 days. OrderID: 8483,negative,Twitter,2025-05-16T16:54:13,delivery delayed day orderid
+322,The product quality is amazing!!!!,positive,Chat,2025-10-12T06:04:31,product quality amazing
+901,Too many bugs in the app.!!!,negative,Instagram,2025-08-31T04:15:27,many bug app
+462,My issue was ignored by the support team. #feedback,negative,Website,2025-09-25T22:30:33,issue ignored support team
+266,Excellent customer support team. pls,positive,Chat,2025-09-15T10:31:54,excellent customer support team pls
+359,@user123 This is my favorite brand ever!,positive,Email,2025-10-21T04:11:57,favorite brand ever
+773,"Terrible service, not recommended. #help",negative,Chat,2025-09-24T23:28:18,terrible service recommended
+876,IT WORKS AS DESCRIBED.,neutral,Website,2025-01-03T19:09:05,work described
+1195,@helpdesk Price seems reasonable.,neutral,Email,2025-04-29T07:51:05,price seems reasonable
+466,I'm disappointed with the quality. https://shop.example.com,negative,Instagram,2025-02-15T18:08:53,im disappointed quality
+434,Still exploring all the features.!!!,neutral,Website,2025-04-03T10:41:46,still exploring feature
+1095,Got what I expected. #feedback,neutral,Website,2025-04-03T13:58:46,got expected
+395,This is my favorite brand ever! #feedback,positive,Instagram,2025-03-14T12:03:26,favorite brand ever
+164,Still exploring all the features. pls,neutral,Chat,2025-05-01T03:44:34,still exploring feature pls
+1036,Still exploring all the features.,neutral,Email,2025-06-21T00:38:33,still exploring feature
+937,Never buying from here again. OrderID: 3440,negative,Twitter,2025-02-15T22:44:49,never buying orderid
+157,Very user-friendly interface.,positive,Chat,2025-06-04T07:41:26,userfriendly interface
+623,Still exploring all the features. OrderID: 2467,neutral,Instagram,2025-08-05T13:17:56,still exploring feature orderid
+941,"@helpdesk Terrible service, not recommended.",negative,Email,2025-05-21T07:29:35,terrible service recommended
+950,@user123 It works as described.,neutral,Website,2025-06-14T18:21:14,work described
+193,Great  service  and  friendly  staff!,positive,Chat,2025-08-26T17:25:22,great service friendly staff
+368,Highly satisfied with my experience. http://example.com,positive,Website,2025-07-31T13:33:43,highly satisfied experience
+428,Got what I expected. #issue,neutral,Website,2025-07-23T21:16:49,got expected
+962,THE PRODUCT STOPPED WORKING AFTER A WEEK.,negative,Instagram,2025-03-29T20:05:23,product stopped working week
+423,The update fixed all my issues. Thanks!!!!,positive,Email,2025-01-16T08:48:31,update fixed issue thanks
+97,My issue was ignored by the support team.,negative,Instagram,2025-06-05T14:39:17,issue ignored support team
+539,CUSTOMER SUPPORT WAS UNHELPFUL.,negative,Chat,2025-08-17T05:53:26,customer support unhelpful
+32,@helpdesk Completely waste of money.,negative,Chat,2025-02-05T21:39:52,completely waste money
+211,"Nothing special, nothing terrible. OrderID: 3981",neutral,Chat,2025-08-10T18:18:31,nothing special nothing terrible orderid
+860,Highly satisfied with my experience. #feedback,positive,Email,2025-05-12T14:05:47,highly satisfied experience
+362,Still exploring all the features. #help,neutral,Email,2025-09-15T01:55:03,still exploring feature
+945,Waiting to test the product properly. https://shop.example.com,neutral,Email,2025-06-02T14:11:50,waiting test product properly
+1075,Packaging was fine. pls,neutral,Twitter,2025-09-01T04:28:54,packaging fine pls
+309,Support staff were polite and efficient.!!!,positive,Email,2025-05-08T23:56:33,support staff polite efficient
+89,Price seems reasonable.,neutral,Email,2025-07-25T17:54:14,price seems reasonable
+610,Fast  delivery  and  good  packaging.,positive,Twitter,2025-05-04T20:30:12,fast delivery good packaging
+232,GOT WHAT I EXPECTED.,neutral,Website,2025-08-14T16:48:33,got expected
+555,Still exploring all the features. OrderID: 9066,neutral,Website,2025-05-21T17:52:10,still exploring feature orderid
+498,Very user-friendly interface. OrderID: 2181,positive,Chat,2025-01-13T16:43:11,userfriendly interface orderid
+1043,@user123 Average performance so far.,neutral,Chat,2025-05-01T18:28:29,average performance far
+310,This is my favorite brand ever! www.example.org,positive,Instagram,2025-06-19T15:40:20,favorite brand ever
+621,Very user-friendly interface. #issue,positive,Chat,2025-03-11T17:30:35,userfriendly interface
+479,Completely waste of money. OrderID: 4291,negative,Twitter,2025-06-26T04:49:49,completely waste money orderid
+606,Support staff were polite and efficient. www.example.org,positive,Instagram,2025-04-08T07:01:52,support staff polite efficient
+891,This is my favorite brand ever! pls,positive,Instagram,2025-05-16T12:25:39,favorite brand ever pls
+11,Completely waste of money. #feedback,negative,Website,2025-07-24T13:10:47,completely waste money
+1027,GREAT SERVICE AND FRIENDLY STAFF!,positive,Instagram,2025-01-25T23:06:43,great service friendly staff
+382,"Nothing special, nothing terrible. #feedback",neutral,Instagram,2025-07-03T17:27:53,nothing special nothing terrible
+64,The  update  fixed  all  my  issues.  Thanks!,positive,Instagram,2025-07-19T21:15:56,update fixed issue thanks
+850,Delivery was delayed by 5 days. www.example.org,negative,Email,2025-05-03T09:12:38,delivery delayed day
+863,Price seems reasonable. #issue,neutral,Instagram,2025-04-16T21:50:54,price seems reasonable
+293,"@user123 Terrible service, not recommended.",negative,Instagram,2025-09-27T04:08:16,terrible service recommended
+241,Great service and friendly staff! OrderID: 9700,positive,Chat,2025-01-27T03:38:53,great service friendly staff orderid
+1089,DELIVERY WAS DELAYED BY 5 DAYS.,negative,Chat,2025-01-05T13:11:17,delivery delayed day
+583,Too many bugs in the app.,negative,Twitter,2025-10-03T20:55:52,many bug app
+406,Price seems reasonable. www.example.org,neutral,Twitter,2025-07-15T13:26:58,price seems reasonable
+731,Still exploring all the features. OrderID: 7563,neutral,Email,2025-07-07T19:27:54,still exploring feature orderid
+1204,great product but the app crashed 3 times today... pls fix,negative,App,2025-01-31T00:00:00,great product app crashed time today pls fix
+431,Great service and friendly staff! :),positive,Website,2025-07-26T11:38:08,great service friendly staff
+906,Got what I expected. #help,neutral,Email,2025-07-03T09:29:44,got expected
+295,The product stopped working after a week. pls,negative,Chat,2025-02-07T02:59:12,product stopped working week pls
+677,"Nothing special, nothing terrible. OrderID: 3174",neutral,Email,2025-08-24T14:06:41,nothing special nothing terrible orderid
+781,Delivery was delayed by 5 days.,negative,Website,2025-03-17T20:34:46,delivery delayed day
+650,"@support Nothing special, nothing terrible.",neutral,Email,2025-04-02T16:31:04,nothing special nothing terrible
+276,Delivery  was  delayed  by  5  days.,negative,Twitter,2025-06-07T09:31:23,delivery delayed day
+483,@helpdesk Highly satisfied with my experience.,positive,Instagram,2025-02-22T22:25:54,highly satisfied experience
+874,"The  product  is  okay,  not  too  bad.",neutral,Website,2025-09-06T16:39:59,product okay bad
+858,Waiting to test the product properly. #feedback,neutral,Twitter,2025-05-25T07:13:59,waiting test product properly
+84,Too many bugs in the app. pls,negative,Twitter,2025-04-29T04:23:34,many bug app pls
+935,"@support Terrible service, not recommended.",negative,Email,2025-08-02T17:31:08,terrible service recommended
+627,@helpdesk Too many bugs in the app.,negative,Website,2025-09-25T09:25:02,many bug app
+130,I received the order yesterday. OrderID: 8724,neutral,Website,2025-06-17T22:12:44,received order yesterday orderid
+894,Never buying from here again. #feedback — thanks!,negative,Instagram,2025-06-04T03:11:26,never buying thanks
+1116,Never buying from here again.,negative,Website,2025-05-27T10:02:32,never buying
+851,FAST DELIVERY AND GOOD PACKAGING.,positive,Website,2025-05-02T16:06:26,fast delivery good packaging
+139,Customer support was unhelpful. pls,negative,Twitter,2025-05-07T23:12:59,customer support unhelpful pls
+928,The interface is confusing and slow. http://example.com,negative,Chat,2025-09-01T07:49:12,interface confusing slow
+142,Great service and friendly staff! https://shop.example.com,positive,Instagram,2025-02-25T17:51:00,great service friendly staff
+225,I'm  disappointed  with  the  quality.,negative,Instagram,2025-09-16T16:23:48,im disappointed quality
+1076,Got what I expected. www.example.org,neutral,Chat,2025-10-22T21:52:12,got expected
+658,Fast delivery and good packaging. http://example.com,positive,Website,2025-06-02T12:03:19,fast delivery good packaging
+827,Price  seems  reasonable.,neutral,Email,2025-03-07T13:20:26,price seems reasonable
+1000,Completely waste of money. OrderID: 5528,negative,Email,2025-03-02T02:35:51,completely waste money orderid
+707,The product stopped working after a week. OrderID: 9834,negative,Twitter,2025-01-28T12:30:29,product stopped working week orderid
+844,I LOVE HOW QUICK THE RESPONSE WAS.,positive,Twitter,2025-02-16T14:27:01,love quick response
+1071,Got what I expected. — thanks!,neutral,Email,2025-07-17T10:41:57,got expected thanks
+40,"The product is okay, not too bad. https://shop.example.com",neutral,Email,2025-01-02T12:08:39,product okay bad
+243,Got what I expected.!!!,neutral,Twitter,2025-06-14T10:23:29,got expected
+137,The product quality is amazing! :),positive,Website,2025-04-17T21:20:58,product quality amazing
+4,Fast delivery and good packaging. https://shop.example.com,positive,Twitter,2025-05-16T01:34:55,fast delivery good packaging
+1198,It works as described. http://example.com,neutral,Instagram,2025-02-19T00:32:38,work described
+747,I received the order yesterday. OrderID: 9842,neutral,Instagram,2025-04-17T10:03:51,received order yesterday orderid
+993,@user123 Got what I expected.,neutral,Website,2025-02-03T06:05:45,got expected
+459,The product quality is amazing! OrderID: 1960,positive,Chat,2025-02-23T15:08:49,product quality amazing orderid
+724,The product stopped working after a week. OrderID: 5528,negative,Twitter,2025-05-12T05:53:49,product stopped working week orderid
+101,Got  what  I  expected.,neutral,Email,2025-03-24T12:00:28,got expected
+644,I'm disappointed with the quality. pls,negative,Instagram,2025-09-08T11:49:44,im disappointed quality pls
+960,@helpdesk Still exploring all the features.,neutral,Chat,2025-04-30T17:58:44,still exploring feature
+813,Highly satisfied with my experience.!!!,positive,Twitter,2025-09-10T04:12:47,highly satisfied experience
+315,I received the order yesterday. https://shop.example.com,neutral,Chat,2025-05-05T18:47:12,received order yesterday
+520,"The product is okay, not too bad. www.example.org",neutral,Website,2025-05-21T09:35:13,product okay bad
+689,I  love  how  quick  the  response  was.,positive,Email,2025-06-16T20:14:55,love quick response
+1145,This is my favorite brand ever!,positive,Chat,2025-04-09T16:13:47,favorite brand ever
+68,"Nothing special, nothing terrible. https://shop.example.com",neutral,Email,2025-02-12T23:24:06,nothing special nothing terrible
+839,Excellent  customer  support  team.,positive,Chat,2025-06-03T15:51:07,excellent customer support team
+300,The product quality is amazing! #issue,positive,Email,2025-03-27T15:49:33,product quality amazing
+426,Delivery was delayed by 5 days. OrderID: 9409,negative,Email,2025-08-31T04:49:02,delivery delayed day orderid
+1078,Fast delivery and good packaging. pls,positive,Email,2025-10-21T13:23:20,fast delivery good packaging pls
+433,My issue was ignored by the support team. :),negative,Chat,2025-10-01T23:14:25,issue ignored support team
+696,@support I'm disappointed with the quality.,negative,Twitter,2025-08-11T12:32:03,im disappointed quality
+534,My issue was ignored by the support team. http://example.com,negative,Chat,2025-02-12T10:18:48,issue ignored support team
+573,The product stopped working after a week. OrderID: 7387,negative,Chat,2025-05-26T16:08:05,product stopped working week orderid
+932,The product quality is amazing!,positive,Email,2025-07-29T04:01:01,product quality amazing
+238,Price seems reasonable. #feedback,neutral,Instagram,2025-07-22T12:33:57,price seems reasonable
+3,The interface is confusing and slow. #feedback,negative,Email,2025-03-23T15:23:12,interface confusing slow
+7,@support Too many bugs in the app.,negative,Twitter,2025-02-06T22:10:40,many bug app
+312,This is my favorite brand ever! OrderID: 3469,positive,Email,2025-09-05T03:48:23,favorite brand ever orderid
+1032,Excellent customer support team. https://shop.example.com,positive,Instagram,2025-06-11T00:26:10,excellent customer support team
+833,@helpdesk Very user-friendly interface.,positive,Email,2025-10-02T07:47:39,userfriendly interface
+216,Price seems reasonable. OrderID: 7825,neutral,Email,2025-09-12T22:50:03,price seems reasonable orderid
+661,Packaging was fine. :),neutral,Instagram,2025-03-10T04:26:33,packaging fine
+693,Completely waste of money. https://shop.example.com,negative,Instagram,2025-02-05T21:46:55,completely waste money
+933,"Terrible service, not recommended.!!!",negative,Twitter,2025-07-11T11:02:28,terrible service recommended
+542,I love how quick the response was. OrderID: 7296,positive,Instagram,2025-09-24T10:25:48,love quick response orderid
+355,"The product is okay, not too bad. #issue",neutral,Website,2025-01-29T11:15:39,product okay bad
+599,"Terrible service, not recommended. OrderID: 6965",negative,Chat,2025-06-14T02:18:22,terrible service recommended orderid
+48,I love how quick the response was.,positive,Website,2025-07-24T19:31:22,love quick response
+319,Delivery was delayed by 5 days. OrderID: 9019,negative,Twitter,2025-07-18T22:15:25,delivery delayed day orderid
+56,Highly satisfied with my experience. :),positive,Chat,2025-03-20T13:36:49,highly satisfied experience
+819,"Nothing special, nothing terrible. #issue",neutral,Twitter,2025-09-08T18:06:18,nothing special nothing terrible
+527,My issue was ignored by the support team. OrderID: 5644,negative,Chat,2025-08-18T22:04:58,issue ignored support team orderid
+1005,Got what I expected. pls,neutral,Email,2025-06-10T06:50:21,got expected pls
+430,Highly satisfied with my experience. OrderID: 5536,positive,Twitter,2025-04-07T05:27:31,highly satisfied experience orderid
+791,The update fixed all my issues. Thanks! https://shop.example.com,positive,Twitter,2025-09-10T20:21:46,update fixed issue thanks
+507,"THE PRODUCT IS OKAY, NOT TOO BAD.",neutral,Website,2025-08-25T23:28:18,product okay bad
+931,@helpdesk Never buying from here again.,negative,Website,2025-03-02T07:44:31,never buying
+834,This  is  my  favorite  brand  ever!,positive,Email,2025-10-24T03:26:56,favorite brand ever
+535,@helpdesk Delivery was delayed by 5 days.,negative,Email,2025-10-23T19:01:30,delivery delayed day
+722,This is my favorite brand ever! OrderID: 4552,positive,Email,2025-03-03T03:08:42,favorite brand ever orderid
+737,Price seems reasonable. OrderID: 7408,neutral,Chat,2025-04-10T18:55:51,price seems reasonable orderid
+553,EXCELLENT CUSTOMER SUPPORT TEAM.,positive,Chat,2025-05-08T22:31:20,excellent customer support team
+93,Excellent customer support team. OrderID: 5335,positive,Chat,2025-05-03T06:19:42,excellent customer support team orderid
+1025,@support Never buying from here again.,negative,Chat,2025-01-10T22:05:59,never buying
+1159,@user123 The interface is confusing and slow.,negative,Instagram,2025-07-08T05:24:02,interface confusing slow
+360,"TERRIBLE SERVICE, NOT RECOMMENDED.",negative,Email,2025-08-30T13:15:07,terrible service recommended
+1148,The interface is confusing and slow. https://shop.example.com,negative,Website,2025-01-12T06:04:40,interface confusing slow
+554,I received the order yesterday.,neutral,Instagram,2025-01-04T19:42:52,received order yesterday
+838,Never buying from here again. #feedback,negative,Website,2025-08-11T20:36:42,never buying
+495,Packaging was fine. #feedback,neutral,Website,2025-07-11T18:43:31,packaging fine
+183,THE UPDATE FIXED ALL MY ISSUES. THANKS!,positive,Instagram,2025-02-16T08:05:02,update fixed issue thanks
+448,"Terrible service, not recommended. OrderID: 1323",negative,Email,2025-08-02T16:10:37,terrible service recommended orderid
+600,@helpdesk The interface is confusing and slow.,negative,Website,2025-03-20T22:19:12,interface confusing slow
+340,I received the order yesterday. OrderID: 5102,neutral,Chat,2025-01-27T14:25:49,received order yesterday orderid
+558,"Terrible service, not recommended. http://example.com",negative,Email,2025-06-16T13:09:55,terrible service recommended
+728,Never buying from here again. https://shop.example.com,negative,Email,2025-01-20T14:13:01,never buying
+799,Too many bugs in the app. www.example.org,negative,Chat,2025-01-07T04:59:10,many bug app
+768,"Nothing special, nothing terrible. OrderID: 5540",neutral,Twitter,2025-06-26T16:28:18,nothing special nothing terrible orderid
+166,My issue was ignored by the support team. OrderID: 6295,negative,Twitter,2025-03-19T16:00:40,issue ignored support team orderid
+286,Price seems reasonable. :),neutral,Instagram,2025-08-24T20:34:15,price seems reasonable
+808,@helpdesk I love how quick the response was.,positive,Website,2025-06-28T12:49:23,love quick response
+695,"The product is okay, not too bad. pls",neutral,Instagram,2025-09-30T10:36:47,product okay bad pls
+1051,I  received  the  order  yesterday.,neutral,Chat,2025-08-12T09:17:37,received order yesterday
+574,The product quality is amazing! www.example.org,positive,Twitter,2025-09-01T17:00:35,product quality amazing
+1102,Delivery was delayed by 5 days. OrderID: 8289,negative,Instagram,2025-06-10T19:01:46,delivery delayed day orderid
+303,@support It works as described.,neutral,Chat,2025-09-03T11:26:20,work described
+939,"The product is okay, not too bad.!!!",neutral,Twitter,2025-10-15T23:29:22,product okay bad
+313,I received the order yesterday. www.example.org,neutral,Twitter,2025-06-25T16:34:41,received order yesterday
+536,Excellent customer support team. OrderID: 6175,positive,Email,2025-03-21T15:30:46,excellent customer support team orderid
+478,@helpdesk Customer support was unhelpful.,negative,Website,2025-06-03T19:56:42,customer support unhelpful
+236,Highly satisfied with my experience. OrderID: 4150,positive,Twitter,2025-10-13T10:52:04,highly satisfied experience orderid
+1114,@user123 My issue was ignored by the support team.,negative,Chat,2025-03-06T05:11:40,issue ignored support team
+561,This is my favorite brand ever! OrderID: 2636,positive,Chat,2025-10-12T15:44:11,favorite brand ever orderid
+840,I received the order yesterday. OrderID: 7757,neutral,Twitter,2025-03-24T09:20:12,received order yesterday orderid
+775,@support Delivery was delayed by 5 days.,negative,Twitter,2025-05-28T01:43:22,delivery delayed day
+585,Too  many  bugs  in  the  app.,negative,Instagram,2025-07-10T16:52:56,many bug app
+446,Packaging was fine. http://example.com,neutral,Chat,2025-04-19T00:47:52,packaging fine
+830,The product quality is amazing! https://shop.example.com,positive,Instagram,2025-10-18T18:44:30,product quality amazing
+1020,AVERAGE PERFORMANCE SO FAR.,neutral,Website,2025-05-30T02:25:48,average performance far
+85,Support staff were polite and efficient.,positive,Chat,2025-04-21T17:37:44,support staff polite efficient
+83,Delivery was delayed by 5 days. OrderID: 7046,negative,Website,2025-06-26T15:29:31,delivery delayed day orderid
+1140,Very user-friendly interface. OrderID: 5985,positive,Twitter,2025-05-24T12:46:49,userfriendly interface orderid
+405,Highly satisfied with my experience.,positive,Email,2025-06-07T14:28:16,highly satisfied experience
+614,The product stopped working after a week. https://shop.example.com,negative,Twitter,2025-07-07T21:11:44,product stopped working week
+655,Average performance so far. https://shop.example.com,neutral,Instagram,2025-09-13T19:47:17,average performance far
+668,"Terrible service, not recommended. https://shop.example.com — thanks!",negative,Website,2025-01-15T06:23:40,terrible service recommended thanks
+63,@user123 I received the order yesterday.,neutral,Chat,2025-04-20T02:20:18,received order yesterday
+239,Price seems reasonable. www.example.org — thanks!,neutral,Instagram,2025-05-12T17:26:33,price seems reasonable thanks
+1122,SUPPORT STAFF WERE POLITE AND EFFICIENT.,positive,Twitter,2025-03-10T18:42:09,support staff polite efficient
+119,@user123 Customer support was unhelpful.,negative,Instagram,2025-05-04T18:07:10,customer support unhelpful
+10,@support Still exploring all the features.,neutral,Instagram,2025-03-15T09:38:38,still exploring feature
+450,Delivery was delayed by 5 days. OrderID: 3247,negative,Email,2025-09-19T22:29:22,delivery delayed day orderid
+461,The  interface  is  confusing  and  slow.,negative,Twitter,2025-01-07T19:06:28,interface confusing slow
+1111,Support staff were polite and efficient. pls,positive,Instagram,2025-02-18T19:15:31,support staff polite efficient pls
+178,Very user-friendly interface.!!!,positive,Twitter,2025-01-17T08:25:40,userfriendly interface
+705,Too many bugs in the app. https://shop.example.com,negative,Email,2025-03-14T19:09:57,many bug app
+1199,"NOTHING SPECIAL, NOTHING TERRIBLE.",neutral,Email,2025-09-13T03:25:35,nothing special nothing terrible
+849,The product stopped working after a week. #issue,negative,Chat,2025-05-23T05:16:33,product stopped working week
+358,Completely waste of money. www.example.org,negative,Email,2025-09-12T16:34:23,completely waste money
+330,Average performance so far. :),neutral,Website,2025-05-24T21:43:51,average performance far
+782,Still exploring all the features. OrderID: 8847,neutral,Chat,2025-10-10T04:15:19,still exploring feature orderid
+1062,I RECEIVED THE ORDER YESTERDAY.,neutral,Twitter,2025-02-13T13:45:09,received order yesterday
+1023,Great service and friendly staff! http://example.com,positive,Twitter,2025-08-09T05:18:00,great service friendly staff
+912,Waiting to test the product properly. OrderID: 6482,neutral,Email,2025-04-14T15:59:14,waiting test product properly orderid
+967,HIGHLY SATISFIED WITH MY EXPERIENCE.,positive,Twitter,2025-01-03T14:16:01,highly satisfied experience
+1044,@user123 Delivery was delayed by 5 days.,negative,Chat,2025-05-08T11:02:08,delivery delayed day
+149,THE INTERFACE IS CONFUSING AND SLOW.,negative,Twitter,2025-06-09T12:48:10,interface confusing slow
+978,@user123 Never buying from here again.,negative,Email,2025-03-07T11:20:50,never buying
+934,@helpdesk The product quality is amazing!,positive,Twitter,2025-05-26T07:50:56,product quality amazing
+387,STILL EXPLORING ALL THE FEATURES.,neutral,Twitter,2025-10-18T20:31:13,still exploring feature
+1,"Terrible servce, not recommended.",negative,Chat,2025-02-22T19:51:22,terrible servce recommended
+1137,"Nothing special, nothing terrible. OrderID: 4091",neutral,Website,2025-03-18T08:21:05,nothing special nothing terrible orderid
+784,@user123 Price seems reasonable.,neutral,Instagram,2025-02-14T18:38:01,price seems reasonable
+1165,@support I love how quick the response was.,positive,Instagram,2025-03-25T11:11:29,love quick response
+1008,Packaging was fine. OrderID: 2830,neutral,Instagram,2025-08-09T01:32:52,packaging fine orderid
+70,Very user-friendly interface. #help,positive,Website,2025-01-27T12:44:30,userfriendly interface
+327,Support staff were polite and efficient. :),positive,Email,2025-08-14T19:53:31,support staff polite efficient
+926,Average  performance  so  far.,neutral,Website,2025-03-13T13:45:01,average performance far
+496,"Terrible service, not recommended. #feedback",negative,Website,2025-02-12T03:29:37,terrible service recommended
+971,"Nothing special, nothing terrible. :)",neutral,Website,2025-08-13T03:28:59,nothing special nothing terrible
+165,@helpdesk This is my favorite brand ever!,positive,Instagram,2025-08-26T20:31:29,favorite brand ever
+517,It works as described. OrderID: 9423,neutral,Chat,2025-04-02T20:37:13,work described orderid
+174,Too many bugs in the app. #feedback,negative,Instagram,2025-03-08T21:39:53,many bug app
+927,Fast delivery and good packaging.!!!,positive,Twitter,2025-08-21T03:34:03,fast delivery good packaging
+492,Too many bugs in the app. #help,negative,Twitter,2025-07-04T10:41:19,many bug app
+989,Excellent customer support team. #help,positive,Twitter,2025-03-29T19:11:05,excellent customer support team
+133,"Nothing  special,  nothing  terrible.",neutral,Chat,2025-08-01T23:50:41,nothing special nothing terrible
+739,The product stopped working after a week. www.example.org,negative,Chat,2025-02-02T07:22:40,product stopped working week
+948,The interface is confusing and slow. OrderID: 1305,negative,Website,2025-02-21T08:58:05,interface confusing slow orderid
+42,Waiting to test the product properly.!!!,neutral,Website,2025-10-10T05:23:30,waiting test product properly
+1009,@support The product quality is amazing!,positive,Website,2025-10-21T14:13:54,product quality amazing
+969,Fast delivery and good packaging. #feedback,positive,Email,2025-09-03T15:43:36,fast delivery good packaging
+367,Highly satisfied with my experience. www.example.org,positive,Instagram,2025-09-09T02:10:50,highly satisfied experience
+1041,@user123 Excellent customer support team.,positive,Chat,2025-04-24T22:08:20,excellent customer support team
+1070,Still exploring all the features. OrderID: 4826,neutral,Instagram,2025-02-11T12:40:56,still exploring feature orderid
+396,@user123 Fast delivery and good packaging.,positive,Twitter,2025-08-17T00:24:53,fast delivery good packaging
+1182,I love how quick the response was. https://shop.example.com,positive,Chat,2025-08-29T05:06:04,love quick response
+177,Waiting to test the product properly. http://example.com,neutral,Website,2025-09-27T01:22:27,waiting test product properly
+19,"Nothing special, nothing terrible. pls",neutral,Instagram,2025-10-09T06:00:43,nothing special nothing terrible pls
+712,I love how quick the response was. OrderID: 3476,positive,Twitter,2025-03-31T09:30:42,love quick response orderid
+62,Got what I expected. OrderID: 5499,neutral,Twitter,2025-05-01T09:53:34,got expected orderid
+273,"The product is okay, not too bad. #feedback",neutral,Email,2025-02-07T06:51:02,product okay bad
+1129,Too many bugs in the app. #issue,negative,Website,2025-05-18T03:57:26,many bug app
+893,Very user-friendly interface. http://example.com,positive,Instagram,2025-07-27T23:56:48,userfriendly interface
+866,Packaging was fine. OrderID: 7283,neutral,Website,2025-05-12T02:39:35,packaging fine orderid
+1107,Average performance so far. pls,neutral,Website,2025-03-25T15:16:49,average performance far pls
+886,Average performance so far. OrderID: 3540,neutral,Website,2025-09-26T03:03:26,average performance far orderid
+457,PRICE SEEMS REASONABLE.,neutral,Twitter,2025-04-04T04:08:40,price seems reasonable
+972,The product stopped working after a week.,negative,Instagram,2025-06-10T02:22:03,product stopped working week
+376,@user123 The product quality is amazing!,positive,Chat,2025-03-08T07:12:49,product quality amazing
+617,Still  exploring  all  the  features.,neutral,Instagram,2025-03-03T08:15:16,still exploring feature
+115,This is my favorite brand ever! OrderID: 2315,positive,Website,2025-07-14T11:31:45,favorite brand ever orderid
+418,Still exploring all the features. https://shop.example.com,neutral,Instagram,2025-02-20T08:17:58,still exploring feature
+602,@user123 The update fixed all my issues. Thanks!,positive,Instagram,2025-09-08T19:08:40,update fixed issue thanks
+605,"The product is okay, not too bad. :)",neutral,Email,2025-02-06T11:03:53,product okay bad
+1152,Delivery was delayed by 5 days. #help,negative,Twitter,2025-10-10T04:20:11,delivery delayed day
+889,"Terrible service, not recommended. https://shop.example.com",negative,Website,2025-01-18T15:29:57,terrible service recommended
+887,Never buying from here again. #help,negative,Twitter,2025-05-08T19:02:42,never buying
+761,Highly satisfied with my experience. #help,positive,Twitter,2025-03-24T16:43:19,highly satisfied experience
+556,"Nothing special, nothing terrible. #help",neutral,Chat,2025-01-28T19:08:29,nothing special nothing terrible
+417,My issue was ignored by the support team. OrderID: 7581,negative,Twitter,2025-05-02T01:47:40,issue ignored support team orderid
+814,Delivery was delayed by 5 days. OrderID: 8273,negative,Instagram,2025-05-29T15:34:53,delivery delayed day orderid
+545,Still exploring all the features. OrderID: 7642,neutral,Website,2025-01-08T02:29:53,still exploring feature orderid
+1058,Packaging was fine. OrderID: 1105,neutral,Instagram,2025-01-01T03:31:37,packaging fine orderid
+909,It works as described. OrderID: 1826,neutral,Instagram,2025-08-23T04:02:19,work described orderid
+1150,@helpdesk I received the order yesterday.,neutral,Instagram,2025-07-25T22:06:29,received order yesterday
+100,Support staff were polite and efficient. OrderID: 5557,positive,Website,2025-08-12T23:06:42,support staff polite efficient orderid
+23,I received the order yesterday.!!!,neutral,Instagram,2025-04-20T19:37:58,received order yesterday
+734,@user123 I'm disappointed with the quality.,negative,Website,2025-05-03T17:48:44,im disappointed quality
+1112,Delivery was delayed by 5 days.!!!,negative,Email,2025-03-29T11:34:40,delivery delayed day
+804,I love how quick the response was. #feedback,positive,Chat,2025-06-07T04:33:49,love quick response
+435,Highly satisfied with my experience. pls,positive,Chat,2025-06-21T23:49:38,highly satisfied experience pls
+1046,Completely waste of money. OrderID: 8101,negative,Instagram,2025-01-11T13:53:13,completely waste money orderid
+237,Price seems reasonable. pls,neutral,Instagram,2025-06-12T17:28:08,price seems reasonable pls
+1163,It works as described. https://shop.example.com,neutral,Email,2025-01-23T04:48:44,work described
+638,Waiting to test the product properly. OrderID: 3589,neutral,Website,2025-09-30T04:18:37,waiting test product properly orderid
+513,@helpdesk Support staff were polite and efficient.,positive,Email,2025-02-08T00:40:41,support staff polite efficient
+1015,@helpdesk The update fixed all my issues. Thanks!,positive,Website,2025-04-14T18:17:40,update fixed issue thanks
+58,Very user-friendly interface. #feedback,positive,Email,2025-08-06T07:58:03,userfriendly interface
+47,Delivery was delayed by 5 days. :),negative,Chat,2025-01-13T07:01:53,delivery delayed day
+999,Very user-friendly interface. https://shop.example.com,positive,Email,2025-07-03T03:00:02,userfriendly interface
+53,Very user-friendly interface. OrderID: 3851,positive,Twitter,2025-07-27T19:56:59,userfriendly interface orderid
+264,I love how quick the response was. www.example.org,positive,Email,2025-05-04T07:30:11,love quick response
+1201,I have been waiting for 2 weeks!!! No reply from support. Very disappointed. http://help.example.com #support,negative,Twitter,2025-01-11T00:00:00,waiting week reply support disappointed
+444,Great service and friendly staff! #issue,positive,Website,2025-09-26T12:18:00,great service friendly staff
+150,Customer support was unhelpful. OrderID: 4674,negative,Twitter,2025-10-12T13:22:56,customer support unhelpful orderid
+125,The product quality is amazing! OrderID: 1645,positive,Instagram,2025-01-18T21:06:05,product quality amazing orderid
+1066,Still exploring all the features. :),neutral,Instagram,2025-07-13T22:14:19,still exploring feature
+51,Support staff were polite and efficient. OrderID: 4228,positive,Email,2025-06-19T22:41:18,support staff polite efficient orderid
+905,I love how quick the response was. OrderID: 3115,positive,Chat,2025-09-09T03:40:25,love quick response orderid
+923,Delivery was delayed by 5 days. #issue,negative,Website,2025-02-26T02:10:57,delivery delayed day
+20,Packaging was fine.,neutral,Chat,2025-06-09T14:31:36,packaging fine
+36,The product stopped working after a week. http://example.com,negative,Chat,2025-06-28T02:30:16,product stopped working week
+900,My issue was ignored by the support team. pls,negative,Instagram,2025-04-29T02:12:36,issue ignored support team pls
+246,This is my favorite brand ever! OrderID: 6489,positive,Website,2025-09-26T17:58:58,favorite brand ever orderid
+1088,"Terrible service, not recommended. :)",negative,Instagram,2025-03-25T21:00:49,terrible service recommended
+785,My issue was ignored by the support team. OrderID: 1918,negative,Twitter,2025-07-23T05:23:11,issue ignored support team orderid
+1189,Fast delivery and good packaging. OrderID: 6496,positive,Twitter,2025-03-25T19:43:04,fast delivery good packaging orderid
+155,"The product is okay, not too bad. OrderID: 5458",neutral,Instagram,2025-09-06T22:06:10,product okay bad orderid
+639,Waiting to test the product properly. pls,neutral,Instagram,2025-07-30T11:02:40,waiting test product properly pls
+663,"Nothing special, nothing terrible.",neutral,Website,2025-05-28T15:32:54,nothing special nothing terrible
+288,"Terrible service, not recommended. OrderID: 3807",negative,Instagram,2025-06-19T20:36:07,terrible service recommended orderid
+18,Price seems reasonable. #help,neutral,Email,2025-02-13T17:41:39,price seems reasonable
+349,Average performance so far.!!!,neutral,Instagram,2025-02-06T19:14:03,average performance far
+991,Fast delivery and good packaging. #issue,positive,Chat,2025-01-24T22:25:44,fast delivery good packaging
+172,Very user-friendly interface. pls,positive,Email,2025-06-21T02:23:59,userfriendly interface pls
+49,@support Highly satisfied with my experience. — thanks!,positive,Website,2025-08-11T12:35:09,highly satisfied experience thanks
+481,The interface is confusing and slow. OrderID: 9747,negative,Instagram,2025-01-07T19:01:55,interface confusing slow orderid
+1132,Price seems reasonable. https://shop.example.com,neutral,Chat,2025-06-16T14:33:32,price seems reasonable
+1033,The product stopped working after a week. OrderID: 5562,negative,Twitter,2025-01-23T02:27:05,product stopped working week orderid
+226,This is my favorite brand ever! OrderID: 2946,positive,Email,2025-07-21T13:35:15,favorite brand ever orderid
+283,"Terrible service, not recommended. OrderID: 8916",negative,Email,2025-01-04T19:22:38,terrible service recommended orderid
+1153,Excellent customer support team. #feedback,positive,Twitter,2025-03-10T09:50:46,excellent customer support team
+230,My issue was ignored by the support team. #help,negative,Email,2025-08-02T21:15:07,issue ignored support team
+1184,Great service and friendly staff! OrderID: 3843,positive,Email,2025-07-22T15:25:24,great service friendly staff orderid
+1186,Customer support was unhelpful. #help,negative,Chat,2025-04-19T14:34:41,customer support unhelpful
+33,Packaging was fine. www.example.org,neutral,Website,2025-01-21T22:33:03,packaging fine
+959,"@support The product is okay, not too bad.",neutral,Instagram,2025-01-05T08:03:55,product okay bad
+504,Got what I expected.!!! — thanks!,neutral,Instagram,2025-08-10T06:45:45,got expected thanks
+801,Excellent customer support team. :),positive,Website,2025-09-30T20:03:55,excellent customer support team
+161,The interface is confusing and slow. #issue,negative,Twitter,2025-03-29T22:30:18,interface confusing slow
+1203,@support My product arrived damaged. OrderID: 5678!!!,negative,Chat,2025-01-21T00:00:00,product arrived damaged orderid
+153,The interface is confusing and slow. www.example.org,negative,Email,2025-02-16T19:18:51,interface confusing slow
+104,Fast delivery and good packaging. OrderID: 9167 — thanks!,positive,Email,2025-04-15T09:43:23,fast delivery good packaging orderid thanks
+120,The update fixed all my issues. Thanks! OrderID: 8529,positive,Email,2025-08-27T10:28:20,update fixed issue thanks orderid
+624,This is my favorite brand ever! OrderID: 5994 — thanks!,positive,Twitter,2025-08-15T22:41:21,favorite brand ever orderid thanks
+1094,I love how quick the response was. http://example.com,positive,Website,2025-04-26T00:50:18,love quick response
+990,PACKAGING WAS FINE.,neutral,Chat,2025-03-08T06:54:16,packaging fine
+946,Fast delivery and good packaging. #help,positive,Chat,2025-10-28T08:36:37,fast delivery good packaging
+473,@user123 Very user-friendly interface.,positive,Email,2025-08-01T01:41:34,userfriendly interface
+1194,Completely waste of money. :),negative,Website,2025-07-15T17:21:55,completely waste money
+1133,@user123 Packaging was fine.,neutral,Chat,2025-03-21T12:31:44,packaging fine
+820,"The product is okay, not too bad. http://example.com",neutral,Instagram,2025-01-14T06:31:14,product okay bad
+147,The product quality is amazing! OrderID: 8770,positive,Email,2025-02-17T15:43:26,product quality amazing orderid
+403,Delivery was delayed by 5 days. OrderID: 5872,negative,Email,2025-07-21T20:49:03,delivery delayed day orderid
+464,"Terrible service, not recommended. OrderID: 3571",negative,Instagram,2025-09-11T06:01:19,terrible service recommended orderid
+198,Completely waste of money. #help,negative,Email,2025-08-09T21:56:04,completely waste money
+203,The product quality is amazing! OrderID: 7077,positive,Email,2025-10-21T05:00:47,product quality amazing orderid
+1143,Great service and friendly staff! OrderID: 3134,positive,Twitter,2025-09-28T22:01:01,great service friendly staff orderid
+649,Great service and friendly staff! OrderID: 3330,positive,Instagram,2025-02-16T18:13:42,great service friendly staff orderid
+973,The update fixed all my issues. Thanks! www.example.org,positive,Email,2025-02-22T02:01:52,update fixed issue thanks
+628,Customer support was unhelpful. OrderID: 1301,negative,Website,2025-01-23T09:18:03,customer support unhelpful orderid
+796,@support Great service and friendly staff!,positive,Chat,2025-07-02T05:56:45,great service friendly staff
+643,Excellent customer support team. #issue,positive,Email,2025-05-19T15:02:18,excellent customer support team
+613,Fast delivery and good packaging. www.example.org,positive,Website,2025-09-19T20:15:18,fast delivery good packaging
+726,Excellent customer support team. OrderID: 3923,positive,Email,2025-03-15T19:41:01,excellent customer support team orderid
+503,Very user-friendly interface. :),positive,Twitter,2025-03-15T10:51:06,userfriendly interface
+930,Never buying from here again. OrderID: 9020,negative,Instagram,2025-03-25T05:15:19,never buying orderid
+521,The interface is confusing and slow. OrderID: 6985,negative,Email,2025-09-22T09:09:35,interface confusing slow orderid
+764,Highly satisfied with my experience. OrderID: 9887,positive,Chat,2025-02-11T22:35:24,highly satisfied experience orderid
+1077,Very user-friendly interface. OrderID: 8159,positive,Chat,2025-05-13T04:12:43,userfriendly interface orderid
+202,Never buying from here again. http://example.com,negative,Twitter,2025-07-05T13:56:21,never buying
+162,Too many bugs in the app. http://example.com,negative,Website,2025-07-25T19:04:36,many bug app
+776,The product quality is amazing! OrderID: 3634,positive,Twitter,2025-04-04T06:23:04,product quality amazing orderid
+509,The product stopped working after a week. #help,negative,Twitter,2025-09-06T16:24:27,product stopped working week
+14,"The product is okay, not too bad. OrderID: 2876",neutral,Website,2025-05-17T23:20:12,product okay bad orderid
+167,Delivery was delayed by 5 days. :) — thanks!,negative,Twitter,2025-09-17T02:42:04,delivery delayed day thanks
+841,Excellent customer support team. http://example.com,positive,Twitter,2025-08-26T17:40:20,excellent customer support team
+958,Got what I expected. OrderID: 6783,neutral,Instagram,2025-07-03T14:04:52,got expected orderid
+511,Packaging was fine. #issue,neutral,Twitter,2025-09-03T16:51:06,packaging fine
+748,The product quality is amazing! OrderID: 8772,positive,Chat,2025-01-23T01:58:01,product quality amazing orderid
+253,This is my favorite brand ever! #help,positive,Instagram,2025-07-11T15:08:25,favorite brand ever
+460,My issue was ignored by the support team. OrderID: 3969,negative,Twitter,2025-01-15T04:45:25,issue ignored support team orderid
+956,Great service and friendly staff! OrderID: 1070,positive,Chat,2025-07-31T20:14:08,great service friendly staff orderid
+331,Highly satisfied with my experience. #issue,positive,Website,2025-02-18T04:56:11,highly satisfied experience
+1096,The interface is confusing and slow. #help,negative,Email,2025-10-03T06:43:53,interface confusing slow
